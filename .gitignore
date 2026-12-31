@@ -19,6 +19,7 @@ runner-results
 
 /multi-reporter-config.json
 /cypress/parallel-weights.json
+/cypress/downloads/
 /cypress/videos/
 /cypress/screenshots/
 

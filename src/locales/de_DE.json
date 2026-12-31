@@ -566,8 +566,20 @@
     "portuguese": "Portugiesisch (Übersetzer gesucht)",
     "polish": "Polnisch (Übersetzer gesucht)"
   },
+  "backup": {
+    "description": "Speichere alle Kampagnen, Helden, die Initiative und die Einstellungen in einer Datei oder stelle sie daraus wieder her.",
+    "export": "In Datei exportieren",
+    "restore": "Aus Datei wiederherstellen",
+    "restore-confirm": "Sicherung vom {date} wiederherstellen?\nDies ersetzt alle Kampagnen, Helden, die Initiative und die Einstellungen auf diesem Gerät.",
+    "restore-confirm-button": "Ersetzen",
+    "error": {
+      "invalid": "Diese Datei ist keine gültige Sicherung.",
+      "restore-failed": "Die Sicherung konnte nicht wiederhergestellt werden. Deine Daten wurden nicht geändert."
+    }
+  },
   "configuration": {
     "language": "Sprache",
+    "backup": "Sicherung",
     "enabled-variant": "Aktivierte Variante",
     "monster-content": "Verfügbare Monster",
     "hero-content": "Verfügbare Helden",

@@ -566,8 +566,20 @@
     "portuguese": "Portuguese (looking for translators)",
     "polish": "Polish (looking for translators)"
   },
+  "backup": {
+    "description": "Save all campaigns, heroes, initiative and settings to a file, or restore them from one.",
+    "export": "Export to file",
+    "restore": "Restore from file",
+    "restore-confirm": "Restore the backup of {date}?\nThis replaces all campaigns, heroes, initiative and settings on this device.",
+    "restore-confirm-button": "Replace",
+    "error": {
+      "invalid": "This file is not a valid backup.",
+      "restore-failed": "The backup could not be restored. Your data was not changed."
+    }
+  },
   "configuration": {
     "language": "Language",
+    "backup": "Backup",
     "enabled-variant": "Enabled variant",
     "monster-content": "Monster content",
     "hero-content": "Hero content",
