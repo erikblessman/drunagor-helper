@@ -561,8 +561,20 @@
     "english": "język angielski",
     "german": "Niemiecki (wciąż w toku)"
   },
+  "backup": {
+    "description": "Zapisz wszystkie kampanie, bohaterów, inicjatywę i ustawienia do pliku lub przywróć je z pliku.",
+    "export": "Eksportuj do pliku",
+    "restore": "Przywróć z pliku",
+    "restore-confirm": "Przywrócić kopię zapasową z {date}?\nZastąpi to wszystkie kampanie, bohaterów, inicjatywę i ustawienia na tym urządzeniu.",
+    "restore-confirm-button": "Zastąp",
+    "error": {
+      "invalid": "Ten plik nie jest prawidłową kopią zapasową.",
+      "restore-failed": "Nie udało się przywrócić kopii zapasowej. Twoje dane nie zostały zmienione."
+    }
+  },
   "configuration": {
     "language": "Język",
+    "backup": "Kopia zapasowa",
     "enabled-variant": "Aktywowany wariant",
     "monster-content": "Dostępne potwory",
     "hero-content": "Dostępni bohaterowie",

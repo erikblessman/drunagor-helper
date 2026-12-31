@@ -566,8 +566,20 @@
     "portuguese": "Portugais (à la recherche de traducteurs)",
     "polish": "Polonais (à la recherche de traducteurs)"
   },
+  "backup": {
+    "description": "Enregistrez toutes les campagnes, les héros, l'initiative et les paramètres dans un fichier, ou restaurez-les à partir d'un fichier.",
+    "export": "Exporter vers un fichier",
+    "restore": "Restaurer depuis un fichier",
+    "restore-confirm": "Restaurer la sauvegarde du {date} ?\nCela remplace toutes les campagnes, les héros, l'initiative et les paramètres sur cet appareil.",
+    "restore-confirm-button": "Remplacer",
+    "error": {
+      "invalid": "Ce fichier n'est pas une sauvegarde valide.",
+      "restore-failed": "La sauvegarde n'a pas pu être restaurée. Vos données n'ont pas été modifiées."
+    }
+  },
   "configuration": {
     "language": "Langue",
+    "backup": "Sauvegarde",
     "enabled-variant": "Variante activée",
     "monster-content": "Contenu monstre",
     "hero-content": "Contenu de héros",
